@@ -11,7 +11,7 @@
 
 Profissional de TI com experiência em administração de redes em ambiente operacional militar e foco em transição para cibersegurança e desenvolvimento de software. Possuo trilha completa de certificações Cisco Networking Academy em segurança ofensiva e defesa de redes, desenvolvida em parceria com a Escola Nacional de Defesa Cibernética (ENaDCiber) e a Escola de Comunicações do Exército Brasileiro (ESCOM/CCOMGEX).
 
-Atualmente desenvolvendo o **Finanças Flex** — aplicativo financeiro colaborativo com segurança como prioridade arquitetural.
+Atualmente desenvolvendo o **DeCifra** — aplicativo financeiro colaborativo com segurança como prioridade arquitetural.
 
 ---
 
@@ -38,7 +38,7 @@ Atualmente desenvolvendo o **Finanças Flex** — aplicativo financeiro colabora
 
 ## 🚀 Projeto em destaque
 
-### [Finanças Flex](https://github.com/lucianosantos-devsec/financas-flex)
+### [DeCifra](https://github.com/lucianosantos-devsec/DeCifra)
 Aplicativo financeiro colaborativo para casais e famílias. Controle de gastos, parcelamentos, alertas e compartilhamento entre usuários.  
 **Segurança é uma prioridade arquitetural, não um recurso adicional.**
 
