@@ -26,6 +26,8 @@ Venho da administração de redes em ambiente militar e tenho a trilha Cisco Net
 
 **[Vitrine de loja com catálogo](https://botao-start-fidovel.pages.dev)**: loja de demonstração (conserto de controles e consoles) em página única, com catálogo filtrável e pedido pelo WhatsApp com mensagem pronta. Nota 100 no PageSpeed e A+ em segurança (securityheaders.com e Mozilla Observatory). HTML/CSS/JS, no Cloudflare Pages.
 
+**[Página de vendas de infoproduto](https://caixa-a-dois-fidovel.pages.dev)**: página de demonstração para uma planilha de finanças de casal e família, com painel ilustrativo e simulador. Nota 100 no PageSpeed e A+ em segurança (securityheaders.com e Mozilla Observatory). HTML/CSS/JS, no Cloudflare Pages.
+
 ## Stack
 
 `Python` `FastAPI` `JavaScript` `React` `React Native` `WordPress` `PHP` `Docker` `Google Cloud` `Linux`
@@ -61,6 +63,8 @@ My background is network administration in a military environment, plus the Cisc
 **[Demo landing page — veterinary clinic](https://pata-clara-fidovel.pages.dev)**: lead-capture landing with WhatsApp scheduling, FAQ and a form that stores no data (LGPD/GDPR), no cookies. Security headers configured for an A+ score on securityheaders.com. HTML/CSS/JS, hosted on Cloudflare Pages.
 
 **[Store showcase with catalog](https://botao-start-fidovel.pages.dev)**: demo shop (game controller and console repair) as a single page, with a filterable catalog and WhatsApp ordering with a ready-made message. 100 on PageSpeed and A+ security (securityheaders.com and Mozilla Observatory). HTML/CSS/JS, on Cloudflare Pages.
+
+**[Product sales page](https://caixa-a-dois-fidovel.pages.dev)**: demo landing for a couple-and-family budgeting spreadsheet, with an illustrative dashboard and a simulator. 100 on PageSpeed and A+ security (securityheaders.com and Mozilla Observatory). HTML/CSS/JS, on Cloudflare Pages.
 
 ### Contact
 
