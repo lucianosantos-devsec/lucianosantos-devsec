@@ -22,6 +22,8 @@ Venho da administração de redes em ambiente militar e tenho a trilha Cisco Net
 
 **[App de finanças compartilhadas](https://github.com/lucianosantos-devsec/app-financas-compartilhadas)**: casais, famílias e grupos dividem gastos e organizam cobranças entre si. Python/FastAPI, React Native, Firestore e Cloud Run, com segurança desde o primeiro commit.
 
+**[Landing de demonstração — clínica](https://pata-clara-fidovel.pages.dev)**: página de captação com agendamento pelo WhatsApp, FAQ e formulário que não coleta dados (LGPD), sem cookies. Cabeçalhos de segurança configurados para nota A+ em securityheaders.com. HTML/CSS/JS, publicada no Cloudflare Pages.
+
 ## Stack
 
 `Python` `FastAPI` `JavaScript` `React` `React Native` `WordPress` `PHP` `Docker` `Google Cloud` `Linux`
@@ -53,6 +55,8 @@ My background is network administration in a military environment, plus the Cisc
 **[Alexandrino de Alencar Association website](https://associacaoalexandrino.com.br)**: WordPress website with online pre-registration, PDF membership agreement, a digital membership card with a QR code that verifies members without exposing personal data, spam protection (Cloudflare Turnstile), security headers and technical SEO.
 
 **[Shared finances app](https://github.com/lucianosantos-devsec/app-financas-compartilhadas)**: couples, families and groups split expenses and settle up with each other. Python/FastAPI, React Native, Firestore and Cloud Run, with security from the first commit.
+
+**[Demo landing page — veterinary clinic](https://pata-clara-fidovel.pages.dev)**: lead-capture landing with WhatsApp scheduling, FAQ and a form that stores no data (LGPD/GDPR), no cookies. Security headers configured for an A+ score on securityheaders.com. HTML/CSS/JS, hosted on Cloudflare Pages.
 
 ### Contact
 
