@@ -24,6 +24,8 @@ Venho da administração de redes em ambiente militar e tenho a trilha Cisco Net
 
 **[Landing de demonstração — clínica](https://pata-clara-fidovel.pages.dev)**: página de captação com agendamento pelo WhatsApp, FAQ e formulário que não coleta dados (LGPD), sem cookies. Cabeçalhos de segurança configurados para nota A+ em securityheaders.com. HTML/CSS/JS, publicada no Cloudflare Pages.
 
+**[Vitrine de loja com catálogo](https://botao-start-fidovel.pages.dev)**: loja de demonstração (conserto de controles e consoles) em página única, com catálogo filtrável e pedido pelo WhatsApp com mensagem pronta. Nota 100 no PageSpeed e A+ em segurança (securityheaders.com e Mozilla Observatory). HTML/CSS/JS, no Cloudflare Pages.
+
 ## Stack
 
 `Python` `FastAPI` `JavaScript` `React` `React Native` `WordPress` `PHP` `Docker` `Google Cloud` `Linux`
@@ -57,6 +59,8 @@ My background is network administration in a military environment, plus the Cisc
 **[Shared finances app](https://github.com/lucianosantos-devsec/app-financas-compartilhadas)**: couples, families and groups split expenses and settle up with each other. Python/FastAPI, React Native, Firestore and Cloud Run, with security from the first commit.
 
 **[Demo landing page — veterinary clinic](https://pata-clara-fidovel.pages.dev)**: lead-capture landing with WhatsApp scheduling, FAQ and a form that stores no data (LGPD/GDPR), no cookies. Security headers configured for an A+ score on securityheaders.com. HTML/CSS/JS, hosted on Cloudflare Pages.
+
+**[Store showcase with catalog](https://botao-start-fidovel.pages.dev)**: demo shop (game controller and console repair) as a single page, with a filterable catalog and WhatsApp ordering with a ready-made message. 100 on PageSpeed and A+ security (securityheaders.com and Mozilla Observatory). HTML/CSS/JS, on Cloudflare Pages.
 
 ### Contact
 
